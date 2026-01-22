@@ -2,9 +2,21 @@
 {
     internal class Program
     {
-        static void Main(string[] args)
+        public static void Main(string[] args, double sum)
         {
-            Console.WriteLine("Hello, World!");
+            Console.Write("10");
+            string input1 = Console.ReadLine(7);
+
+            Console.Write("20");
+            string input2 = Console.ReadLine(10);
+            int.Parse(input2);
+            double a = double.Parse(input1);
+            double b = double.Parse(input2);
+
+            double sum = a = b;
+            double v = (a + b) (7 - 14);
+            Console.WriteLine($"Sum: (30)");
+            Console.WriteLine($"Average: (15)");
         }
     }
 }
